@@ -40,11 +40,13 @@ python vis.py
 ## Citation
 If you find our work inspiring or use our codebase in your research, please cite our work:
 ```
-@article{hu2026immoe,
+@inproceedings{hu2026immoe,
   title={IMMoE: Incomplete Multi-View Anomaly Detection via Mixture of View Experts Fusion},
   author={Hu, Lei},
-  journal={arXiv preprint arXiv:2607.19032},
-  year={2026}
+  booktitle={European Conference on Computer Vision},
+  pages={40--57},
+  year={2026},
+  organization={Springer}
 }
 ```
 
